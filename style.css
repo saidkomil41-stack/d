@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+.list{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+
+}
+.item{
+    color: #000000;
+font-size: 32px;
+font-weight: 700;
+
+}
+header{
+    padding-top: 76px;
+}
+h1{
+    color: #000000;
+
+
+font-size: 64px;
+font-weight: 700;
+
+text-align: center;
+}
+.hero{
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+
+
+.tr{
+  background: #ff0000;
+width: 558px;
+height: 452px;
+display: flex;
+justify-content: space-around;
+color: rgba(255, 255, 255, 1);
+
+font-family: Inter;
+font-size: 64px;
+font-weight: 700;
+line-height: 77px;
+letter-spacing: 0%;
+text-align: center;
+align-items: center;
+}
+.ty{
+    padding-left: 20px;
+width: 558px;
+height: 452px;
+background: #ff0000;
+display: flex;
+justify-content: space-around;color: rgba(255, 255, 255, 1);
+
+font-family: Inter;
+font-size: 64px;
+font-weight: 700;
+line-height: 77px;
+letter-spacing: 0%;
+text-align: center;
+align-items: center;
+
+}
+.wrapper{
+    display: flex;
+    justify-content: space-around;
+}
+.lit{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    
+}
+.ite{
+    list-style: none;
+    color: #000000;
+
+font-family: Inter;
+font-size: 32px;
+font-weight: 700;
+line-height: 39px;
+letter-spacing: 0%;
+text-align: left;
+display: flex;
+justify-content: space-around;
+}
+   .lhl{
+    padding-top: 257px;
+   }
